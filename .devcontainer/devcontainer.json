@@ -1,0 +1,12 @@
+ {
+  "name": "Student Marketplace (Streamlit)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  },
+  "postCreateCommand": "pip install -r requirements.txt",
+  "forwardPorts": [8501],
+  "postAttachCommand": "streamlit run streamlit_app.py --server.port 8501 --server.address 0.0.0.0"
+}
